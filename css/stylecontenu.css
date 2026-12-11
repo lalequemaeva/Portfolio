@@ -1,0 +1,139 @@
+.carte .liste {
+  display: block;
+  border: 0;
+  padding: 0 0 0 18px;
+  text-align: left;
+}
+
+.liste li {
+  margin-bottom: 4px;
+}
+
+.date {
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.niveau {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.points {
+  color: #5b4b8a;
+  white-space: nowrap;
+}
+
+.cartes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto 32px;
+}
+
+.carte {
+  flex: 1 1 280px;
+  max-width: 520px;
+  padding: 8px 24px 16px;
+  background-color: #fff;
+  border: 1px solid #b87c4c;
+  border-radius: 10px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.carte h2 {
+  font-size: 1.2rem;
+}
+
+.carte a {
+  color: #5b4b8a;
+}
+
+.a-completer {
+  border: 2px dashed #b87c4c;
+  border-radius: 8px;
+  padding: 10px;
+  font-style: italic;
+}
+
+.page-index { --accent: #edc92c; }
+.page-competences, .page-experiences, .page-formation, .page-projets { --accent: #ed7c2c; }
+.page-loisirs { --accent: #2a4993; }
+.page-contact, .page-mentions-legales { --accent: #84a57b; }
+
+.carte { border-top: 6px solid var(--accent); }
+.carte h3 { font-size: 1.2rem; }
+.cartes { align-items: flex-start; }
+.theme { text-align: center; color: #5b4b8a; }
+.carte.accueil { max-width: 1100px; }
+summary { cursor: pointer; color: #5b4b8a; }
+body:not(.page-index) header br { display: none; }
+body:not(.page-index) h1 { margin-bottom: 8px; }
+body:not(.page-index) .theme { margin: 12px 0 8px; }
+body:not(.page-index) .carte h3 { margin: 8px 0; }
+body:not(.page-index) .carte > p { margin: 8px 0; }
+body:not(.page-index) .carte details { margin-top: 8px; }
+
+.cv { text-align: center; margin: 0 0 24px; }
+details[open] summary { margin-bottom: 20px; }
+
+/* Accueil */
+.accueil-page { max-width: 1100px; margin: 24px auto 32px; }
+.accueil-page .carte { max-width: none; }
+.presentation { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 32px; padding: 28px; }
+.presentation > div { flex: 1 1 280px; }
+.photo { border-radius: 50%; object-fit: cover; border: 6px solid #edc92c; }
+.badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.badges span { background-color: #f7f1de; border: 1px solid #b87c4c; border-radius: 20px; padding: 4px 14px; font-size: 0.9rem; }
+.boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.accueil-page .cartes { margin-bottom: 0; align-items: stretch; }
+.tuiles { display: flex; flex-wrap: wrap; gap: 20px; }
+.tuile { flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; padding: 20px; text-align: center; text-decoration: none; color: #5a3100; background-color: #fff; border: 1px solid #b87c4c; border-top: 6px solid var(--accent); border-radius: 10px; }
+.tuile:hover, .tuile:focus-visible { transform: translateY(-4px); }
+.tuile { transition: transform 0.2s; }
+@media (prefers-reduced-motion: reduce) { .tuile { transition: none; } }
+.carte a.contact { color: #fff; }
+
+/* Polices d'origine : Varela Round en graisse normale */
+h2, h3, .tuile strong { font-weight: 400; }
+
+/* Qui suis-je : lecture plus confortable */
+.accueil-page .quisuisje { padding: 12px 32px 20px; text-align: left; line-height: 1.7; }
+.quisuisje h3 { color: #5b4b8a; margin: 16px 0 4px; }
+.quisuisje p { margin: 0 0 8px; }
+.quisuisje strong { font-weight: 400; background-color: #fbefb8; }
+
+/* Bouton pour remonter en haut */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.retour-haut { position: fixed; right: 16px; bottom: 16px; width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background-color: #5b4b8a; color: #fff; font-size: 1.4rem; text-decoration: none; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25); }
+.retour-haut:hover { background-color: #675990; }
+footer.bas { padding-bottom: 56px; }
+
+/* Espace entre les bulles et le texte de présentation */
+.badges { margin: 0 0 32px; gap: 12px; }
+.presentation .police { margin: 0 auto 32px; line-height: 1.7; }
+.presentation .boutons { margin-bottom: 0; }
+
+/* Footer juste sous le contenu */
+footer.bas { padding-top: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.cartes:last-child, main section:last-child .cartes { margin-bottom: 0; }
+main { margin-bottom: 24px; }
+
+/* Adaptation aux petits écrans */
+.carte { min-width: 0; flex-basis: min(280px, 100%); }
+.accueil-page .carte { flex-basis: auto; }
+.accueil-page .cartes .carte { flex-basis: min(280px, 100%); }
+@media (max-width: 600px) {
+  ul:not(.liste) { gap: 8px 22px; justify-content: center; padding: 8px 12px 8px 26px; }
+  .presentation { padding: 20px 16px; gap: 20px; }
+  .presentation > div { flex-basis: 100%; }
+  .photo { width: 180px; height: 180px; }
+  .accueil-page .quisuisje { padding: 8px 18px 16px; }
+  .carte { padding-left: 16px; padding-right: 16px; }
+  .boutons .contact { flex: 1 1 100%; text-align: center; }
+}
