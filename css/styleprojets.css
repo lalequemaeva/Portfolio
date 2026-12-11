@@ -4,6 +4,10 @@ body {
   font-family: "Varela Round", sans-serif;
 }
 
+body.page-projets article[id] {
+  scroll-margin-top: calc(50vh - 6rem);
+}
+
 ul {
   border: 1px solid #b87c4c;
   width: fit-content;
